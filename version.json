@@ -1,26 +1,16 @@
 {
   "schemaVersion": 2,
   "enabled": true,
-  "versionName": "5.5.8",
-  "versionCode": 55008,
-  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v5.5.8/app-release.apk",
-  "sha256": "c268cd6118f791cb4b9caa736c451daca0205fffea4413059173c6195c916f0b",
+  "versionName": "5.5.9",
+  "versionCode": 55009,
+  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v5.5.9/app-release.apk",
+  "sha256": "ce2e566e86cacf7c70d6720412d3abf001355bd88c8097406300b0bcfd04d449",
   "forceUpdate": false,
+  "apkSizeBytes": 41203689,
   "releaseNotes": [
-    "﻿ShanJi V5.5.8",
-    "日记按日期分组，新增独立无边框编辑页及本地草稿。",
-    "新增通知栏闪记同步磁贴，待办默认周视图。",
-    "移除 Telegram 通用问答入口，保留记录同步、分类、回执及失败核对机制。"
+    "日记可切换周、月、年视图，点日期筛选，点月份查看日记。",
+    "点日记时间或编辑页的「改日期」可补记，保留原时间。",
+    "Telegram 同步后新增待办、内容、日记和取消菜单，首次成功选择分类后收起旧键盘。"
   ],
-  "apkSizeBytes": 41187305,
-  "patches": [
-    {
-      "fromVersionName": "5.5.7",
-      "fromVersionCode": 55007,
-      "fromSha256": "8d61da157b38a6ba151d14f49d679424a71fed2903709acceed8d762831e39cc",
-      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v5.5.8/from-55007-to-55008.bsdiff",
-      "patchSha256": "d310eb83af73b2fb80477d64a8d160df86633e0cbfd1450a29a8eae3387460cf",
-      "patchSizeBytes": 17353991
-    }
-  ]
+  "patches": []
 }
