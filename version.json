@@ -1,26 +1,16 @@
 {
-  "schemaVersion": 2,
-  "enabled": true,
-  "versionName": "5.5.9",
-  "versionCode": 55009,
-  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v5.5.9/app-release.apk",
-  "sha256": "ce2e566e86cacf7c70d6720412d3abf001355bd88c8097406300b0bcfd04d449",
-  "forceUpdate": false,
-  "releaseNotes": [
-    "﻿ShanJi V5.5.9",
-    "日记可切换周、月、年视图，点日期筛选，点月份查看日记。",
-    "点日记时间或编辑页的「改日期」可补记，保留原时间。",
-    "Telegram 同步后新增待办、内容、日记和取消菜单，首次成功选择分类后收起旧键盘。"
-  ],
-  "apkSizeBytes": 41203689,
-  "patches": [
-    {
-      "fromVersionName": "5.5.8",
-      "fromVersionCode": 55008,
-      "fromSha256": "c268cd6118f791cb4b9caa736c451daca0205fffea4413059173c6195c916f0b",
-      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v5.5.9/from-55008-to-55009.bsdiff",
-      "patchSha256": "99fe9f4308f7622f466be641dbe56b45e6965d1be1bb8904e0372ebac7518c01",
-      "patchSizeBytes": 4696436
-    }
-  ]
+    "schemaVersion":  2,
+    "enabled":  true,
+    "versionName":  "5.5.10",
+    "versionCode":  55010,
+    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v5.5.10/app-release.apk",
+    "sha256":  "755467fd19518515230f02a86c1bb71df2dea55cabe6c4ba90b14395b617ba7b",
+    "forceUpdate":  false,
+    "apkSizeBytes":  41203689,
+    "releaseNotes":  [
+                         "Telegram 新增日程和待办默认归入工作，仍可手动修改分类。"
+                     ],
+    "patches":  [
+
+                ]
 }
