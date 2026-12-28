@@ -1,24 +1,17 @@
 {
-  "schemaVersion": 2,
-  "enabled": true,
-  "versionName": "5.5.10",
-  "versionCode": 55010,
-  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v5.5.10/app-release.apk",
-  "sha256": "755467fd19518515230f02a86c1bb71df2dea55cabe6c4ba90b14395b617ba7b",
-  "forceUpdate": false,
-  "releaseNotes": [
-    "﻿ShanJi V5.5.10",
-    "Telegram 新增日程和待办默认归入工作，仍可手动修改分类。"
-  ],
-  "apkSizeBytes": 41203689,
-  "patches": [
-    {
-      "fromVersionName": "5.5.9",
-      "fromVersionCode": 55009,
-      "fromSha256": "ce2e566e86cacf7c70d6720412d3abf001355bd88c8097406300b0bcfd04d449",
-      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v5.5.10/from-55009-to-55010.bsdiff",
-      "patchSha256": "f966f336980649aeb1dc91d6a10ed634feee3710f405a063ba900f98f2e26820",
-      "patchSizeBytes": 4607965
-    }
-  ]
+    "schemaVersion":  2,
+    "enabled":  true,
+    "versionName":  "6.0",
+    "versionCode":  60000,
+    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0/app-release.apk",
+    "sha256":  "701201523a5d0b53938ce637b3fda0fe246922d418bbf77c9f6fa77c27bd6518",
+    "forceUpdate":  false,
+    "apkSizeBytes":  41335825,
+    "releaseNotes":  [
+                         "闪记 6.0：液态玻璃界面与交互优化。",
+                         "待办、日历、AI 助手等页面更新。"
+                     ],
+    "patches":  [
+
+                ]
 }
