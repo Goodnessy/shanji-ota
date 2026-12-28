@@ -1,17 +1,24 @@
 {
-    "schemaVersion":  2,
-    "enabled":  true,
-    "versionName":  "6.0",
-    "versionCode":  60000,
-    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0/app-release.apk",
-    "sha256":  "701201523a5d0b53938ce637b3fda0fe246922d418bbf77c9f6fa77c27bd6518",
-    "forceUpdate":  false,
-    "apkSizeBytes":  41335825,
-    "releaseNotes":  [
-                         "闪记 6.0：液态玻璃界面与交互优化。",
-                         "待办、日历、AI 助手等页面更新。"
-                     ],
-    "patches":  [
-
-                ]
+  "schemaVersion": 2,
+  "enabled": true,
+  "versionName": "6.0",
+  "versionCode": 60000,
+  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0/app-release.apk",
+  "sha256": "701201523a5d0b53938ce637b3fda0fe246922d418bbf77c9f6fa77c27bd6518",
+  "forceUpdate": false,
+  "releaseNotes": [
+    "闪记 6.0：液态玻璃界面与交互优化。",
+    "待办、日历、AI 助手等页面更新。"
+  ],
+  "apkSizeBytes": 41335825,
+  "patches": [
+    {
+      "fromVersionName": "5.5.10",
+      "fromVersionCode": 55010,
+      "fromSha256": "755467fd19518515230f02a86c1bb71df2dea55cabe6c4ba90b14395b617ba7b",
+      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0/from-55010-to-60000.bsdiff",
+      "patchSha256": "b046a5e6332a38d23ef874dcaefc49334ec464d95b37206db2ece67f4eaa57ee",
+      "patchSizeBytes": 17421495
+    }
+  ]
 }
