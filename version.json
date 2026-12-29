@@ -1,17 +1,24 @@
 {
-    "schemaVersion":  2,
-    "enabled":  true,
-    "versionName":  "6.0.3",
-    "versionCode":  60003,
-    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.3/app-release.apk",
-    "sha256":  "174eb6fdf5b080cc0e2ec89b2076cf84086c5ac9159eaa29aa60b3cfcaeab06b",
-    "forceUpdate":  false,
-    "apkSizeBytes":  41401361,
-    "releaseNotes":  [
-                         "闪记 6.0.3 · 素材列表改为纯文字卡片，保留来源筛选和置顶备忘。日记可连续浏览历史，点月份选择日期。",
-                         "统一阅读工具栏与笔记、置顶备忘编辑页。AI 助手支持独立会话、继续历史对话和自定义快捷问题，减少识别过程提示。"
-                     ],
-    "patches":  [
-
-                ]
+  "schemaVersion": 2,
+  "enabled": true,
+  "versionName": "6.0.3",
+  "versionCode": 60003,
+  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.3/app-release.apk",
+  "sha256": "174eb6fdf5b080cc0e2ec89b2076cf84086c5ac9159eaa29aa60b3cfcaeab06b",
+  "forceUpdate": false,
+  "releaseNotes": [
+    "闪记 6.0.3 · 素材列表改为纯文字卡片，保留来源筛选和置顶备忘。日记可连续浏览历史，点月份选择日期。",
+    "统一阅读工具栏与笔记、置顶备忘编辑页。AI 助手支持独立会话、继续历史对话和自定义快捷问题，减少识别过程提示。"
+  ],
+  "apkSizeBytes": 41401361,
+  "patches": [
+    {
+      "fromVersionName": "6.0.2",
+      "fromVersionCode": 60002,
+      "fromSha256": "c4b79d1da16b117289ae2c0dead47f4151f5fc91917314429b75817a463033fc",
+      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.3/from-60002-to-60003.bsdiff",
+      "patchSha256": "9da5feae93e3d8604a6ef5b8bda71e379ef9e08b109177f52a9791da394bb9fc",
+      "patchSizeBytes": 17302525
+    }
+  ]
 }
