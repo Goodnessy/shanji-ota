@@ -1,17 +1,24 @@
 {
-    "schemaVersion":  2,
-    "enabled":  true,
-    "versionName":  "6.0.2",
-    "versionCode":  60002,
-    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.2/app-release.apk",
-    "sha256":  "c4b79d1da16b117289ae2c0dead47f4151f5fc91917314429b75817a463033fc",
-    "forceUpdate":  false,
-    "apkSizeBytes":  41384977,
-    "releaseNotes":  [
-                         "闪记 6.0.2 统一日记、待办、素材、阅读、搜索及设置子页的工具栏、选择器和确认弹窗。",
-                         "素材筛选与批量操作更清晰，阅读工具适配窄屏，AI 助手按日定位和编辑确认沿用统一样式。"
-                     ],
-    "patches":  [
-
-                ]
+  "schemaVersion": 2,
+  "enabled": true,
+  "versionName": "6.0.2",
+  "versionCode": 60002,
+  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.2/app-release.apk",
+  "sha256": "c4b79d1da16b117289ae2c0dead47f4151f5fc91917314429b75817a463033fc",
+  "forceUpdate": false,
+  "releaseNotes": [
+    "闪记 6.0.2 统一日记、待办、素材、阅读、搜索及设置子页的工具栏、选择器和确认弹窗。",
+    "素材筛选与批量操作更清晰，阅读工具适配窄屏，AI 助手按日定位和编辑确认沿用统一样式。"
+  ],
+  "apkSizeBytes": 41384977,
+  "patches": [
+    {
+      "fromVersionName": "6.0.1",
+      "fromVersionCode": 60001,
+      "fromSha256": "583da815dc1e432700df47e6d698e3def55bed06226681fb8badce26f70aee8e",
+      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.2/from-60001-to-60002.bsdiff",
+      "patchSha256": "68c05dacd9c679e12cc8dec902af45e70c962649a09087261a089f54fce40487",
+      "patchSizeBytes": 15934395
+    }
+  ]
 }
