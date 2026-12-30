@@ -1,24 +1,17 @@
 {
-  "schemaVersion": 2,
-  "enabled": true,
-  "versionName": "6.0.3",
-  "versionCode": 60003,
-  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.3/app-release.apk",
-  "sha256": "174eb6fdf5b080cc0e2ec89b2076cf84086c5ac9159eaa29aa60b3cfcaeab06b",
-  "forceUpdate": false,
-  "releaseNotes": [
-    "闪记 6.0.3 · 素材列表改为纯文字卡片，保留来源筛选和置顶备忘。日记可连续浏览历史，点月份选择日期。",
-    "统一阅读工具栏与笔记、置顶备忘编辑页。AI 助手支持独立会话、继续历史对话和自定义快捷问题，减少识别过程提示。"
-  ],
-  "apkSizeBytes": 41401361,
-  "patches": [
-    {
-      "fromVersionName": "6.0.2",
-      "fromVersionCode": 60002,
-      "fromSha256": "c4b79d1da16b117289ae2c0dead47f4151f5fc91917314429b75817a463033fc",
-      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.3/from-60002-to-60003.bsdiff",
-      "patchSha256": "9da5feae93e3d8604a6ef5b8bda71e379ef9e08b109177f52a9791da394bb9fc",
-      "patchSizeBytes": 17302525
-    }
-  ]
+    "schemaVersion":  2,
+    "enabled":  true,
+    "versionName":  "6.0.4",
+    "versionCode":  60004,
+    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.4/app-release.apk",
+    "sha256":  "1ff9950e4de7970a009762824d63cfde23271bbea6f577cee80d22789ef8bb03",
+    "forceUpdate":  false,
+    "apkSizeBytes":  41450513,
+    "releaseNotes":  [
+                         "闪记 6.0.4 · 待办支持日、周、月、全部与分类筛选。助手直接查询今日待办和素材，可勾选完成，复盘排除未来待办。",
+                         "调整素材阅读加载。日记按日期连续展示，支持手动添加城市区县，按范围导出 PDF、Markdown 或 ZIP，保存到手机或通过电脑下载。"
+                     ],
+    "patches":  [
+
+                ]
 }
