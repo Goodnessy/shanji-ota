@@ -1,17 +1,24 @@
 {
-    "schemaVersion":  2,
-    "enabled":  true,
-    "versionName":  "6.0.6",
-    "versionCode":  60006,
-    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.6/app-release.apk",
-    "sha256":  "6258da583d1a9e43bcb0f8efe695c27179550116b3fe63799b25faa2c5e7de3a",
-    "forceUpdate":  false,
-    "apkSizeBytes":  41450513,
-    "releaseNotes":  [
-                         "闪记 6.0.6 · 待办视图改为左上角下拉切换，日历标题居中，周月列表按条目加载。仅在顶部主动下拉并松手后同步。",
-                         "AI 助手在首次有效回复后为新对话生成标题，支持在历史对话中手动重命名。"
-                     ],
-    "patches":  [
-
-                ]
+  "schemaVersion": 2,
+  "enabled": true,
+  "versionName": "6.0.6",
+  "versionCode": 60006,
+  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.6/app-release.apk",
+  "sha256": "6258da583d1a9e43bcb0f8efe695c27179550116b3fe63799b25faa2c5e7de3a",
+  "forceUpdate": false,
+  "releaseNotes": [
+    "闪记 6.0.6 · 待办视图改为左上角下拉切换，日历标题居中，周月列表按条目加载。仅在顶部主动下拉并松手后同步。",
+    "AI 助手在首次有效回复后为新对话生成标题，支持在历史对话中手动重命名。"
+  ],
+  "apkSizeBytes": 41450513,
+  "patches": [
+    {
+      "fromVersionName": "6.0.5",
+      "fromVersionCode": 60005,
+      "fromSha256": "987b6ccb7bfc8fb6cd6801bc9a51f79f36e1d14a66d3258ba9ff5e2580a92be5",
+      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.6/from-60005-to-60006.bsdiff",
+      "patchSha256": "a49cc8febd02586487135cf965388ed33d1ace6fd491827169d0a99af638215b",
+      "patchSizeBytes": 17500536
+    }
+  ]
 }
