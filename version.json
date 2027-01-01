@@ -1,24 +1,17 @@
 {
-  "schemaVersion": 2,
-  "enabled": true,
-  "versionName": "6.0.6",
-  "versionCode": 60006,
-  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.6/app-release.apk",
-  "sha256": "6258da583d1a9e43bcb0f8efe695c27179550116b3fe63799b25faa2c5e7de3a",
-  "forceUpdate": false,
-  "releaseNotes": [
-    "闪记 6.0.6 · 待办视图改为左上角下拉切换，日历标题居中，周月列表按条目加载。仅在顶部主动下拉并松手后同步。",
-    "AI 助手在首次有效回复后为新对话生成标题，支持在历史对话中手动重命名。"
-  ],
-  "apkSizeBytes": 41450513,
-  "patches": [
-    {
-      "fromVersionName": "6.0.5",
-      "fromVersionCode": 60005,
-      "fromSha256": "987b6ccb7bfc8fb6cd6801bc9a51f79f36e1d14a66d3258ba9ff5e2580a92be5",
-      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.6/from-60005-to-60006.bsdiff",
-      "patchSha256": "a49cc8febd02586487135cf965388ed33d1ace6fd491827169d0a99af638215b",
-      "patchSizeBytes": 17500536
-    }
-  ]
+    "schemaVersion":  2,
+    "enabled":  true,
+    "versionName":  "6.0.7",
+    "versionCode":  60007,
+    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.7/app-release.apk",
+    "sha256":  "070321ce9a9160e34b7daee8e9445e8534f3bf965faee029ac702f7383e182e5",
+    "forceUpdate":  false,
+    "apkSizeBytes":  41483281,
+    "releaseNotes":  [
+                         "闪记 6.0.7 · 助手支持连续本地问答、按时间回顾与统计，优化补充信息、对话命名、历史删除和玻璃样式。",
+                         "同日待办和系统日程合并展示，勾选后保持原位。修复新建文字素材，左滑后点击删除，可撤销。"
+                     ],
+    "patches":  [
+
+                ]
 }
