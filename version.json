@@ -1,18 +1,25 @@
 {
-    "schemaVersion":  2,
-    "enabled":  true,
-    "versionName":  "6.0.8",
-    "versionCode":  60008,
-    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.8/app-release.apk",
-    "sha256":  "c3cbde055ecc787308ee27b93c4dbef0f00f35a18f7794f7e3ed9d052c5eba3f",
-    "forceUpdate":  false,
-    "apkSizeBytes":  41549041,
-    "releaseNotes":  [
-                         "闪记 6.0.8 · 优化最近一个月检索、连续追问、等待与重答，参考记录可展开查看。",
-                         "日记新增置顶、沉浸阅读、统计和分享长图。",
-                         "统一文章标题、列表、引用和正文排版，素材新增抖音、微博分类及品牌图标。"
-                     ],
-    "patches":  [
-
-                ]
+  "schemaVersion": 2,
+  "enabled": true,
+  "versionName": "6.0.8",
+  "versionCode": 60008,
+  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.8/app-release.apk",
+  "sha256": "c3cbde055ecc787308ee27b93c4dbef0f00f35a18f7794f7e3ed9d052c5eba3f",
+  "forceUpdate": false,
+  "releaseNotes": [
+    "闪记 6.0.8 · 优化最近一个月检索、连续追问、等待与重答，参考记录可展开查看。",
+    "日记新增置顶、沉浸阅读、统计和分享长图。",
+    "统一文章标题、列表、引用和正文排版，素材新增抖音、微博分类及品牌图标。"
+  ],
+  "apkSizeBytes": 41549041,
+  "patches": [
+    {
+      "fromVersionName": "6.0.7",
+      "fromVersionCode": 60007,
+      "fromSha256": "070321ce9a9160e34b7daee8e9445e8534f3bf965faee029ac702f7383e182e5",
+      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.8/from-60007-to-60008.bsdiff",
+      "patchSha256": "c1cfd4c4bcffe873869fc044ae6fb5679f6661faa4a8b72ec272e9c07281c86e",
+      "patchSizeBytes": 16107664
+    }
+  ]
 }
