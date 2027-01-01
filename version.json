@@ -1,19 +1,26 @@
 {
-    "schemaVersion":  2,
-    "enabled":  true,
-    "versionName":  "6.0.9",
-    "versionCode":  60009,
-    "apkUrl":  "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.9/app-release.apk",
-    "sha256":  "3ea99875d5b9142334300ac037cee6490280c77444a535c6d3375fa963ba7bca",
-    "forceUpdate":  false,
-    "apkSizeBytes":  41417969,
-    "releaseNotes":  [
-                         "闪记 6.0.9 · 素材支持查看历史版本，优化视频号分类、解析反馈和搜索。",
-                         "日记新增跨年分隔和快捷日期导航，优化助手气泡及文章阅读排版。",
-                         "下载视频后可提取 AAC 音轨。云端转录需配置硅基流动，自动上传默认关闭，可在 AI 设置中开启。",
-                         "扩展业务提示词管理，支持转录校对与手动深度整理。"
-                     ],
-    "patches":  [
-
-                ]
+  "schemaVersion": 2,
+  "enabled": true,
+  "versionName": "6.0.9",
+  "versionCode": 60009,
+  "apkUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.9/app-release.apk",
+  "sha256": "3ea99875d5b9142334300ac037cee6490280c77444a535c6d3375fa963ba7bca",
+  "forceUpdate": false,
+  "releaseNotes": [
+    "闪记 6.0.9 · 素材支持查看历史版本，优化视频号分类、解析反馈和搜索。",
+    "日记新增跨年分隔和快捷日期导航，优化助手气泡及文章阅读排版。",
+    "下载视频后可提取 AAC 音轨。云端转录需配置硅基流动，自动上传默认关闭，可在 AI 设置中开启。",
+    "扩展业务提示词管理，支持转录校对与手动深度整理。"
+  ],
+  "apkSizeBytes": 41417969,
+  "patches": [
+    {
+      "fromVersionName": "6.0.8",
+      "fromVersionCode": 60008,
+      "fromSha256": "c3cbde055ecc787308ee27b93c4dbef0f00f35a18f7794f7e3ed9d052c5eba3f",
+      "patchUrl": "https://github.com/Goodnessy/shanji-ota/releases/download/v6.0.9/from-60008-to-60009.bsdiff",
+      "patchSha256": "177647dafe3094400d4cf638390968c48825991f0ab22cf0e260771517158715",
+      "patchSizeBytes": 17433347
+    }
+  ]
 }
